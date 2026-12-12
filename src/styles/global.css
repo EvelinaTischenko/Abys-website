@@ -66,13 +66,17 @@ body {
   display: flex;
   flex-direction: column;
   gap: 1rem;
-  filter: drop-shadow(10px 10px 0 #FFD4D8);
+  background-color: #ffd4d8;
 }
 
 .post {
   padding: clamp(1rem, 2vw, 2rem);
-  background-image: url("/images/post-bg_webready.png");
-  background-size: 700px;
+  background-color: #fffdfc;
+  background-image:
+    linear-gradient(rgba(58, 103, 155, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(58, 103, 155, 0.12) 1px, transparent 1px);
+  background-size: 24px 24px;
+
 }
 
 .post--with-image {
